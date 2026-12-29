@@ -27,15 +27,15 @@ The goal is not merely portability. It is sovereignty: the ability to run, inspe
 
 Most of this ecosystem is Apache-2.0 and free. Seven vertical workspaces are licensed, priced in public, with paid 30-day full-source evaluation, credited in full against a licence, and no sales call required.
 
-| Product | Domain | Price | |
-|---|---|---|---|
-| **OxiAutoRS** | AUTOSAR Classic + Adaptive | from $40k/yr | [→](https://autors.cooljapan.tech/) |
-| **OxiMed** | DICOM · FHIR · IEC 62304 evidence | from $48k/yr | [→](https://med.cooljapan.tech/) |
-| **OxiCAD** | B-Rep geometry kernel | from $60k/yr | [→](https://cad.cooljapan.tech/) |
-| **OxiAero** | DO-178C evidence tooling | on request | [→](https://aero.cooljapan.tech/) |
-| **OxiEDA** | RTL to GDSII | on request | [→](https://eda.cooljapan.tech/) |
-| **Oxi3D** | Spatial · tessellation · point cloud | on request | [→](https://3d.cooljapan.tech/) |
-| **OxiCAR** | Autonomous driving simulation | on request | [→](https://car.cooljapan.tech/) |
+| Product | Domain | Price | Demo |  |
+| --- | --- | --- | --- | --- |
+| **OxiAutoRS** | AUTOSAR Classic + Adaptive | from $40k/yr | — | [→](https://autors.cooljapan.tech/) |
+| **OxiMed** | DICOM · FHIR · IEC 62304 evidence | from $48k/yr | [DICOM de-identification](https://deid.cooljapan.tech/) | [→](https://med.cooljapan.tech/) |
+| **OxiCAD** | B-Rep geometry kernel | from $60k/yr | [STL to STEP](https://stl2step.cooljapan.tech/) | [→](https://cad.cooljapan.tech/) |
+| **OxiAero** | DO-178C evidence tooling | on request | — | [→](https://aero.cooljapan.tech/) |
+| **OxiEDA** | RTL to GDSII | on request | — | [→](https://eda.cooljapan.tech/) |
+| **Oxi3D** | Spatial · tessellation · point cloud | on request | — | [→](https://3d.cooljapan.tech/) |
+| **OxiCAR** | Autonomous driving simulation | on request | — | [→](https://car.cooljapan.tech/) |
 
 Each page states its own gaps by file. Start with the source, not a meeting.
 
@@ -51,7 +51,7 @@ Support the ongoing development of the Apache-2.0 ecosystem, or secure commercia
 | **Commercial Support Partner** | **$4,500** | Written commercial licence for internal production use of BSL crates, up to 10 hrs/mo engineering & review, priority triage, quarterly briefing |
 | **Strategic Support Partner** | **$12,000** | Commercial licence covering multiple named BSL crates & tooling, up to 40 hrs/mo dedicated engineering, monthly working session, pre-release builds |
 
-> **BSL-1.1 Crates & Evaluation:** Selected crates (such as `cargo-formal` and "Sponsor Only" projects below) are licensed under **BUSL-1.1** (converting automatically to Apache-2.0 on the change date). While their GitHub repositories remain private, full packages are published on [crates.io](https://crates.io/) for free evaluation and non-production use. Production use requires a commercial licence via the tiers above—check the exact terms at [cooljapan.tech/bsl](https://cooljapan.tech/bsl/). No sales calls required.
+> **BSL-1.1 Crates & Evaluation:** Selected crates (`cargo-formal` and the others in [their own table below](#-core-projects--bsl-11-sponsor-only-for-production-use)) are licensed under **BUSL-1.1** (converting automatically to Apache-2.0 on the change date). While their GitHub repositories remain private, full packages are published on [crates.io](https://crates.io/) for free evaluation and non-production use. Production use requires a commercial licence via the tiers above—check the exact terms at [cooljapan.tech/bsl](https://cooljapan.tech/bsl/). No sales calls required.
 
 ---
 
@@ -67,37 +67,73 @@ Support the ongoing development of the Apache-2.0 ecosystem, or secure commercia
 
 ---
 
-### 🚀 Core Projects
+### 🌐 Try It in Your Browser
 
-| Category                          | Project            | Description                                                                 | Link |
-|-----------------------------------|--------------------|-----------------------------------------------------------------------------|------|
-| **Scientific Computing**          | SciRS2             | Complete NumPy/SciPy/scikit-learn replacement (~3M SLoC)                    | [→](https://github.com/cool-japan/scirs) |
-| **Scientific Computing**          | OxiPhysics         | Unified physics engine - Bullet/OpenFOAM/LAMMPS/CalculiX replacement (Sponsor Only)        | [→](https://cooljapan.tech/bsl/oxiphysics/) |
-| **LLM**                           | OxiBonsai          | Pure Rust 1-Bit (Sub-2-Bit) LLM Inference Engine + IMAGEN for PrismML Bonsai Models  | [→](https://github.com/cool-japan/oxibonsai) |
-| **LLM**                           | OxiLLaMa           | Pure Rust LLM inference engine — the sovereign alternative to llama.cpp (Sponsor Only)     | [→](https://cooljapan.tech/bsl/oxillama/) |
-| **GPU (CUDA)**                    | OxiCUDA            | NVIDIA CUDA Toolkit software stack with type-safe, memory-safe Rust code    | [→](https://github.com/cool-japan/oxicuda) |
-| **Media & Computer Vision**       | OxiMedia           | FFmpeg + OpenCV replacement (108 crates)  (~3M SLoC)                      | [→](https://github.com/cool-japan/oximedia) |
-| **Geospatial**                    | OxiGeo            | Pure Rust geospatial data processing engine — cloud-native, full CRS & format support               | [→](https://github.com/cool-japan/oxigeo) |
-| **GIS**                    | OxiGIS            | Pure Rust (100%) Implementation of Full-Stack GIS Interface — a desktop and browser GIS application with zero C/C++/Python FFI (Sponsor Only) - [DEMO](https://gis.cooljapan.tech/) | [→](https://cooljapan.tech/bsl/oxigis/) |
-| **GIS**                    | OxiSky            | Fly over the cities of Japan in 3D, right in the browser (WASM, WebGPU/WebGL2) — PLATEAU city models with GSI aerial photos and elevation, plus sea-level, viewshed & terrain analysis. Free to use, in 20 languages, also for Windows & Linux | [→](https://sky.cooljapan.tech/) |
-| **Deep Learning**                 | ToRSh              | PyTorch-compatible framework with native sharding                           | [→](https://github.com/cool-japan/torsh) |
-| **Semantic Web & AI Reasoning**   | OxiRS          | Rust-native platform for Semantic Web, SPARQL 1.2, GraphQL, Digital Twin (Apache Jena replacement) - [DEMO1](https://ecolod.org/) | [→](https://github.com/cool-japan/oxirs) |
-| **Confidential Computing**        | AmateRS            | Distributed database with Fully Homomorphic Encryption (FHE) — run queries and computation directly on encrypted data without ever exposing plaintext to the server (Sponsor Only)     | [→](https://cooljapan.tech/bsl/amaters/) |
-| **Scientific Computing**          | QuantRS2           | Full Quantum Computing Framework (QuantRS2)                                 | [→](https://github.com/cool-japan/quantrs) |
-| **Digital Humans**                | OxiHuman           | Privacy-first parametric human body generator (WASM/WebGPU) (Sponsor Only) - [DEMO](https://cooljapan.tech/bodylab/) | [→](https://cooljapan.tech/bsl/oxihuman/) |
-| **Digital Humans**                | OxiGAF             | Gaussian avatar reconstruction from monocular video (Sponsor Only)                 | [→](https://cooljapan.tech/bsl/oxigaf/) |
-| **Pure Rust Demo (EML)**           | Phop               | Differentiable symbolic-discovery engine written entirely in pure Rust (Sponsor Only)     | [→](https://cooljapan.tech/bsl/phop/) |
-| **Legal Technology**              | Legalis-RS (legalis)| Legal statute parser, analyzer & simulator (Legal DX)                       | [→](https://github.com/cool-japan/legalis) |
-| **Government Technology (GovTech)** | OxigenAI         | OxigenAI rebuilds the (Japan) Digital Agency's government AI legal system "GenAI", powered by Legalis-RS and OxiZ (Sponsor Only)   | [→](https://cooljapan.tech/bsl/oxigenai/) |
-| **XML**   | OxiXML            | Pure Rust libraries of XSLT 3.0 / XQuery / XSD 1.1 / RELAX NG / Schematron / XMLDSig / XSL-FO / RDF 1.2 / Turtle / RDF-XML / JSON-LD / RDFa / SVG / canonicalization / SPARQL     | [→](https://github.com/cool-japan/oxixml) |
-| **Ephemeris**   | OxiEphemeris            | A pure-Rust, clean-room astronomical ephemeris engine (esp. for Astrology) (Sponsor Only)    | [→](https://cooljapan.tech/bsl/oxiephemeris/) |
-| **Robot OS**   | AstRS            | Pure Rust dataflow middleware for the robotic age (Pure Rust alternative to ROS2) (Sponsor Only)   | [→](https://cooljapan.tech/bsl/astrs/) |
-| **Real-time Signal Processing**   | Kizzasi            | Rust-native AGSP for continuous audio, sensor, robotics & video streams (Sponsor Only)     | [→](https://cooljapan.tech/bsl/kizzasi/) |
-| **Compression & Archive** | OxiArc | Pure Rust compression & archive stack — zero-C/FFI replacement for zlib / zstd / brotli / xz / libarchive (DEFLATE, Zstd, Brotli, LZMA, LZH, ZIP, TAR) — [Live Demo](https://play.cooljapan.dev/arc) | [→](https://github.com/cool-japan/oxiarc) |
-| **Formal Verification**           | OxiLean            | Memory-safe Interactive Theorem Prover (Lean 4 inspired)                    | [→](https://github.com/cool-japan/oxilean) |
-| **Formal Verification**           | OxiZ               | High-performance SMT solver (Z3 replacement) - [DEMO](https://play.cooljapan.dev/oxiz)   | [→](https://github.com/cool-japan/oxiz) |
-| **Formal Verification** | cargo-formal | Cargo subcommand for formal verification of Rust crates with `cargo formal` ergonomics, powered by OxiZ & OxiLean (BSL-1.1 / Sponsor Only) | [→](https://cooljapan.tech/cargo-formal/) |
-| ...                               | 50+ more projects  | Full ecosystem overview at [cooljapan.tech](https://cooljapan.tech)                                   | — |
+Pure Rust compiled to WebAssembly. Nothing to install, no account.
+
+- **[OxiSky](https://sky.cooljapan.tech/)** — fly over the cities of Japan in 3D (WebGPU/WebGL2): PLATEAU city models with GSI aerial photos and elevation, plus sea-level, viewshed & terrain analysis. Free to use, in 20 languages, also for Windows & Linux
+- **[OxiGIS](https://gis.cooljapan.tech/)** — a full GIS application in a browser tab
+- **[COOLJAPAN Playground](https://play.cooljapan.dev/)** — short demos of SciRS2, OxiFFT, OxiGeo, OxiMedia, OxiHuman, OxiArc, OxiZ and MeCrab
+- **[BALLSTORM](https://ballstorm.cooljapan.tech/)** — a brick breaker with a storm of balls, also offline
+
+**Apps for work.** Calculating and viewing results are free. Saving results from your own data needs a licence key: [all apps](https://cooljapan.tech/wasm/en/) · [prices](https://cooljapan.tech/wasm/terms/en/#prices)
+
+| App | What it does | Built on |
+|---|---|---|
+| [STL to STEP](https://stl2step.cooljapan.tech/) | Turns the triangles of a mechanical part into real CAD faces | OxiCAD |
+| [Video and audio check](https://qc.cooljapan.tech/) | Loudness, flashes, signal levels, black pictures and silence, before delivery | OxiMedia |
+| [EUDR plot check](https://eudr.cooljapan.tech/) | Compares supplier plots with public maps of forest and forest loss | OxiGeo |
+| [DICOM de-identification](https://deid.cooljapan.tech/) | Removes identifying data and the face from CT and MR studies, with review by a person | OxiMed |
+| [Sun, view and flood depth](https://sunwind.cooljapan.tech/) | For a window in Japan: hours of direct sun, the view, flood depth on the hazard maps | OxiSky, OxiEphemeris |
+| [Shift roster](https://shift.cooljapan.tech/) 🇯🇵 | Builds a staff roster, or names the wishes and rules that contradict each other | OxiZ |
+| [Battery storage returns](https://bess.cooljapan.tech/) 🇯🇵 | Revenue, payback and IRR of a grid battery under the Japanese market rules | OxiGrid |
+| [As-built surface check](https://dekigata.cooljapan.tech/) 🇯🇵 | Compares a point cloud with the design surface and the Japanese tolerances | OxiGeo, OxiXML |
+| [Formula finder](https://formula.cooljapan.tech/) 🇯🇵 | Looks for a short formula behind a table of measurements | Phop |
+
+🇯🇵 = in Japanese only
+
+---
+
+### 🚀 Core Projects — Open Source
+
+| Category | Project | Description | Demo | Link |
+|---|---|---|---|---|
+| **Scientific Computing** | SciRS2 | Complete NumPy/SciPy/scikit-learn replacement (~3M SLoC) | [Interpolate](https://play.cooljapan.dev/interpolate) · [Tomography](https://play.cooljapan.dev/tomo) | [→](https://github.com/cool-japan/scirs) |
+| **LLM** | OxiBonsai | Pure Rust 1-Bit (Sub-2-Bit) LLM Inference Engine + IMAGEN for PrismML Bonsai Models | — | [→](https://github.com/cool-japan/oxibonsai) |
+| **GPU (CUDA)** | OxiCUDA | NVIDIA CUDA Toolkit software stack with type-safe, memory-safe Rust code | — | [→](https://github.com/cool-japan/oxicuda) |
+| **Media & Computer Vision** | OxiMedia | FFmpeg + OpenCV replacement (108 crates)  (~3M SLoC) | [OxiScope](https://cooljapan.tech/oxiscope/) · [OxiLink](https://oxilink.cooljapan.tech/) · [Playground](https://play.cooljapan.dev/media) · [Delivery check](https://qc.cooljapan.tech/) | [→](https://github.com/cool-japan/oximedia) |
+| **Geospatial** | OxiGeo | Pure Rust geospatial data processing engine — cloud-native, full CRS & format support | [GeoLab](https://cooljapan.tech/geolab/) · [GeoSentinel](https://cooljapan.tech/geosentinel/) · [GeoVault](https://cooljapan.tech/geovault/) · [GeoParquet Live](https://cooljapan.tech/geoparquet/) · [Playground](https://play.cooljapan.dev/geo) | [→](https://github.com/cool-japan/oxigeo) |
+| **Deep Learning** | ToRSh | PyTorch-compatible framework with native sharding | — | [→](https://github.com/cool-japan/torsh) |
+| **Semantic Web & AI Reasoning** | OxiRS | Rust-native platform for Semantic Web, SPARQL 1.2, GraphQL, Digital Twin (Apache Jena replacement) | [EcoLOD](https://ecolod.org/) | [→](https://github.com/cool-japan/oxirs) |
+| **Scientific Computing** | QuantRS2 | Full Quantum Computing Framework (QuantRS2) | — | [→](https://github.com/cool-japan/quantrs) |
+| **Legal Technology** | Legalis-RS (legalis) | Legal statute parser, analyzer & simulator (Legal DX) | — | [→](https://github.com/cool-japan/legalis) |
+| **XML** | OxiXML | Pure Rust libraries of XSLT 3.0 / XQuery / XSD 1.1 / RELAX NG / Schematron / XMLDSig / XSL-FO / RDF 1.2 / Turtle / RDF-XML / JSON-LD / RDFa / SVG / canonicalization / SPARQL | — | [→](https://github.com/cool-japan/oxixml) |
+| **Compression & Archive** | OxiArc | Pure Rust compression & archive stack — zero-C/FFI replacement for zlib / zstd / brotli / xz / libarchive (DEFLATE, Zstd, Brotli, LZMA, LZH, ZIP, TAR) | [Playground](https://play.cooljapan.dev/arc) | [→](https://github.com/cool-japan/oxiarc) |
+| **Formal Verification** | OxiLean | Memory-safe Interactive Theorem Prover (Lean 4 inspired) | — | [→](https://github.com/cool-japan/oxilean) |
+| **Formal Verification** | OxiZ | High-performance SMT solver (Z3 replacement) | [Playground](https://play.cooljapan.dev/oxiz) · [Shift roster 🇯🇵](https://shift.cooljapan.tech/) | [→](https://github.com/cool-japan/oxiz) |
+| ... | 50+ more projects | Full ecosystem overview at [cooljapan.tech](https://cooljapan.tech) | — | — |
+
+---
+
+### 🔑 Core Projects — BSL-1.1 (Sponsor Only for Production Use)
+
+Free to evaluate and for non-production use, from [crates.io](https://crates.io/). Production use needs a [sponsorship](#-sponsorship--commercial-support). Each version becomes Apache-2.0 on its change date.
+
+| Category | Project | Description | Demo | Link |
+|---|---|---|---|---|
+| **Scientific Computing** | OxiPhysics | Unified physics engine - Bullet/OpenFOAM/LAMMPS/CalculiX replacement | — | [→](https://cooljapan.tech/bsl/oxiphysics/) |
+| **LLM** | OxiLLaMa | Pure Rust LLM inference engine — the sovereign alternative to llama.cpp | — | [→](https://cooljapan.tech/bsl/oxillama/) |
+| **GIS** | OxiGIS | Pure Rust (100%) Implementation of Full-Stack GIS Interface — a desktop and browser GIS application with zero C/C++/Python FFI | [OxiGIS](https://gis.cooljapan.tech/) | [→](https://cooljapan.tech/bsl/oxigis/) |
+| **Confidential Computing** | AmateRS | Distributed database with Fully Homomorphic Encryption (FHE) — run queries and computation directly on encrypted data without ever exposing plaintext to the server | — | [→](https://cooljapan.tech/bsl/amaters/) |
+| **Digital Humans** | OxiHuman | Privacy-first parametric human body generator (WASM/WebGPU) | [BodyLab](https://cooljapan.tech/bodylab/) · [Playground](https://play.cooljapan.dev/human) | [→](https://cooljapan.tech/bsl/oxihuman/) |
+| **Digital Humans** | OxiGAF | Gaussian avatar reconstruction from monocular video | — | [→](https://cooljapan.tech/bsl/oxigaf/) |
+| **Pure Rust Demo (EML)** | Phop | Differentiable symbolic-discovery engine written entirely in pure Rust | [Formula finder 🇯🇵](https://formula.cooljapan.tech/) | [→](https://cooljapan.tech/bsl/phop/) |
+| **Government Technology (GovTech)** | OxigenAI | OxigenAI rebuilds the (Japan) Digital Agency's government AI legal system "GenAI", powered by Legalis-RS and OxiZ | — | [→](https://cooljapan.tech/bsl/oxigenai/) |
+| **Ephemeris** | OxiEphemeris | A pure-Rust, clean-room astronomical ephemeris engine (esp. for Astrology) | — | [→](https://cooljapan.tech/bsl/oxiephemeris/) |
+| **Robot OS** | AstRS | Pure Rust dataflow middleware for the robotic age (Pure Rust alternative to ROS2) | — | [→](https://cooljapan.tech/bsl/astrs/) |
+| **Real-time Signal Processing** | Kizzasi | Rust-native AGSP for continuous audio, sensor, robotics & video streams | — | [→](https://cooljapan.tech/bsl/kizzasi/) |
+| **Formal Verification** | cargo-formal | Cargo subcommand for formal verification of Rust crates with `cargo formal` ergonomics, powered by OxiZ & OxiLean | — | [→](https://cooljapan.tech/cargo-formal/) |
+| ... | More BSL-1.1 projects | Full list with terms at [cooljapan.tech/bsl](https://cooljapan.tech/bsl/) | — | — |
 
 **Full project list** → [Ecosystem Overview](https://cooljapan.tech)
 
