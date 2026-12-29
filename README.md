@@ -33,7 +33,7 @@ Most of this ecosystem is Apache-2.0 and free. Seven vertical workspaces are lic
 | **OxiMed** | DICOM · FHIR · IEC 62304 evidence | from $48k/yr | [DICOM de-identification](https://deid.cooljapan.tech/) | [→](https://med.cooljapan.tech/) |
 | **OxiCAD** | B-Rep geometry kernel | from $60k/yr | [STL to STEP](https://stl2step.cooljapan.tech/) | [→](https://cad.cooljapan.tech/) |
 | **OxiAero** | DO-178C evidence tooling | on request | — | [→](https://aero.cooljapan.tech/) |
-| **OxiEDA** | RTL to GDSII | on request | — | [→](https://eda.cooljapan.tech/) |
+| **OxiEDA** | RTL to GDSII | on request | [Verilog to chip layout](https://chip.cooljapan.tech/) | [→](https://eda.cooljapan.tech/) |
 | **Oxi3D** | Spatial · tessellation · point cloud | on request | — | [→](https://3d.cooljapan.tech/) |
 | **OxiCAR** | Autonomous driving simulation | on request | — | [→](https://car.cooljapan.tech/) |
 
@@ -84,6 +84,7 @@ Pure Rust compiled to WebAssembly. Nothing to install, no account.
 | [Video and audio check](https://qc.cooljapan.tech/) | Loudness, flashes, signal levels, black pictures and silence, before delivery | OxiMedia |
 | [EUDR plot check](https://eudr.cooljapan.tech/) | Compares supplier plots with public maps of forest and forest loss | OxiGeo |
 | [DICOM de-identification](https://deid.cooljapan.tech/) | Removes identifying data and the face from CT and MR studies, with review by a person | OxiMed |
+| [From Verilog to a chip layout](https://chip.cooljapan.tech/) | Follows a small digital circuit to gates, placement, wires and a GDSII file, for the classroom | OxiEDA |
 | [Sun, view and flood depth](https://sunwind.cooljapan.tech/) | For a window in Japan: hours of direct sun, the view, flood depth on the hazard maps | OxiSky, OxiEphemeris |
 | [Shift roster](https://shift.cooljapan.tech/) 🇯🇵 | Builds a staff roster, or names the wishes and rules that contradict each other | OxiZ |
 | [Battery storage returns](https://bess.cooljapan.tech/) 🇯🇵 | Revenue, payback and IRR of a grid battery under the Japanese market rules | OxiGrid |
