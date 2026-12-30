@@ -1,3 +1,5 @@
+**English** | [日本語](https://github.com/cool-japan/cool-japan/blob/main/README_ja.md)
+
 ![Crates](https://img.shields.io/badge/crates-1116-orange)
 ![SLoC](https://img.shields.io/badge/SLoC-~40M-blue)
 ![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
@@ -47,11 +49,11 @@ Support the ongoing development of the Apache-2.0 ecosystem, or secure commercia
 
 | Tier | Monthly | Focus & Deliverables |
 |---|---|---|
-| **Ecosystem & Tooling Partner** | **$1,500** | Production use of a single BSL tool (e.g., cargo-formal) & sustained maintenance for 100% Pure Rust infrastructure, roadmap input, public recognition |
-| **Commercial Support Partner** | **$4,500** | Written commercial licence for internal production use of BSL crates, up to 10 hrs/mo engineering & review, priority triage, quarterly briefing |
-| **Strategic Support Partner** | **$12,000** | Commercial licence covering multiple named BSL crates & tooling, up to 40 hrs/mo dedicated engineering, monthly working session, pre-release builds |
+| **Ecosystem & Tooling Partner** | **$1,500** | Production use of one BSL project (e.g., cargo-formal), sustained maintenance for 100% Pure Rust infrastructure, roadmap input, public recognition |
+| **Commercial Support Partner** | **$4,500** | Production use of up to five BSL projects, those you name to us in writing, up to 10 hrs/mo engineering & review, priority triage, quarterly briefing |
+| **Strategic Support Partner** | **$12,000** | Production use of every BSL project, up to 40 hrs/mo dedicated engineering, monthly working session, pre-release builds |
 
-> **BSL-1.1 Crates & Evaluation:** Selected crates (`cargo-formal` and the others in [their own table below](#-core-projects--bsl-11-sponsor-only-for-production-use)) are licensed under **BUSL-1.1** (converting automatically to Apache-2.0 on the change date). While their GitHub repositories remain private, full packages are published on [crates.io](https://crates.io/) for free evaluation and non-production use. Production use requires a commercial licence via the tiers above—check the exact terms at [cooljapan.tech/bsl](https://cooljapan.tech/bsl/). No sales calls required.
+> **BSL-1.1 Crates & Evaluation:** Selected crates (`cargo-formal` and the others in [their own table below](#-core-projects--bsl-11-sponsor-only-for-production-use)) are licensed under **BUSL-1.1** (converting automatically to Apache-2.0 on the change date). While their GitHub repositories remain private, full packages are published on [crates.io](https://crates.io/) for free evaluation and non-production use. Production use requires a sponsorship at one of the tiers above. Any commercial use counts as production use, and so does publishing software that depends on a BSL project (for example in a public GitHub repository or on crates.io), commercial or not. The `LICENSE` file shipped with each version governs; see also [cooljapan.tech/bsl](https://cooljapan.tech/bsl/). No sales calls required.
 
 ---
 
