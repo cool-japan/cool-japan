@@ -70,6 +70,7 @@
 | **科学技術計算** | QuantRS2 | 量子コンピューティングのフレームワーク | — | [→](https://github.com/cool-japan/quantrs) |
 | **法律** | Legalis-RS (legalis) | 法令の構文解析、分析、シミュレーション（リーガル DX） | — | [→](https://github.com/cool-japan/legalis) |
 | **XML** | OxiXML | XSLT 3.0 / XQuery / XSD 1.1 / RELAX NG / Schematron / XMLDSig / XSL-FO / RDF 1.2 / Turtle / RDF-XML / JSON-LD / RDFa / SVG / 正規化 / SPARQL のピュア Rust ライブラリ群 | — | [→](https://github.com/cool-japan/oxixml) |
+| **XML** | FOP RUST (fop) | Apache FOP のピュア Rust による再実装。XSL-FO 文書や、XML と XSLT スタイルシートを、JVM なしで PDF（タグ付き PDF も可）、SVG、PostScript、PNG、JPEG、テキストに変換します | — | [→](https://github.com/cool-japan/fop) |
 | **圧縮・アーカイブ** | OxiArc | zlib / zstd / brotli / xz / libarchive を C も FFI も使わずに置き換えます（DEFLATE、Zstd、Brotli、LZMA、LZH、ZIP、TAR） | [Playground](https://play.cooljapan.dev/arc) | [→](https://github.com/cool-japan/oxiarc) |
 | **形式検証** | OxiLean | メモリ安全な対話的定理証明器（Lean 4 に着想） | — | [→](https://github.com/cool-japan/oxilean) |
 | **形式検証** | OxiZ | 高性能な SMT ソルバ（Z3 の代替） | [Playground](https://play.cooljapan.dev/oxiz) · [勤務表](https://shift.cooljapan.tech/) | [→](https://github.com/cool-japan/oxiz) |

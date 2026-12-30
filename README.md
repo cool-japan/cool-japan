@@ -111,6 +111,7 @@ Pure Rust compiled to WebAssembly. Nothing to install, no account.
 | **Scientific Computing** | QuantRS2 | Full Quantum Computing Framework (QuantRS2) | — | [→](https://github.com/cool-japan/quantrs) |
 | **Legal Technology** | Legalis-RS (legalis) | Legal statute parser, analyzer & simulator (Legal DX) | — | [→](https://github.com/cool-japan/legalis) |
 | **XML** | OxiXML | Pure Rust libraries of XSLT 3.0 / XQuery / XSD 1.1 / RELAX NG / Schematron / XMLDSig / XSL-FO / RDF 1.2 / Turtle / RDF-XML / JSON-LD / RDFa / SVG / canonicalization / SPARQL | — | [→](https://github.com/cool-japan/oxixml) |
+| **XML** | FOP RUST (fop) | Pure Rust reimplementation of Apache FOP — turns XSL-FO, or XML with an XSLT stylesheet, into PDF (tagged PDF too), SVG, PostScript, PNG, JPEG and plain text, without a JVM | — | [→](https://github.com/cool-japan/fop) |
 | **Compression & Archive** | OxiArc | Pure Rust compression & archive stack — zero-C/FFI replacement for zlib / zstd / brotli / xz / libarchive (DEFLATE, Zstd, Brotli, LZMA, LZH, ZIP, TAR) | [Playground](https://play.cooljapan.dev/arc) | [→](https://github.com/cool-japan/oxiarc) |
 | **Formal Verification** | OxiLean | Memory-safe Interactive Theorem Prover (Lean 4 inspired) | — | [→](https://github.com/cool-japan/oxilean) |
 | **Formal Verification** | OxiZ | High-performance SMT solver (Z3 replacement) | [Playground](https://play.cooljapan.dev/oxiz) · [Shift roster 🇯🇵](https://shift.cooljapan.tech/) | [→](https://github.com/cool-japan/oxiz) |
