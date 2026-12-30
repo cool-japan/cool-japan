@@ -75,6 +75,11 @@
 | **形式検証** | OxiZ | 高性能な SMT ソルバ（Z3 の代替） | [Playground](https://play.cooljapan.dev/oxiz) · [勤務表](https://shift.cooljapan.tech/) | [→](https://github.com/cool-japan/oxiz) |
 | … | ほか50以上 | 全体は [ja.cooljapan.tech](https://ja.cooljapan.tech/) にあります | — | — |
 
+**OxiRS の応用事例**
+
+- **[wik.jp](https://wik.jp/)** — 日本に関する Linked Open Data の永続 URI サービス。現行法令、学校、産業分類、市区町村などを検索でき、SPARQL、GraphQL、MCP でも使えます
+- **[laos.jp](https://laos.jp/)** — ラオスデータポータル。県、民族、言語、遺産、経済特区、法令などの Linked Open Data（laos.world）を日本語で閲覧できます
+
 ---
 
 <a id="bsl"></a>

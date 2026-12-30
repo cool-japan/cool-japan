@@ -32,6 +32,11 @@ ONLY_ENGLISH = {
     "https://img.shields.io/badge/crates-": "exact crate count, changes often",
     "https://img.shields.io/badge/Read_the_Story-": "badge; the story is linked in the text",
 }
+# Links that only README_ja.md has, on purpose.
+ONLY_JAPANESE = {
+    "https://wik.jp/": "OxiRS in use, for readers in Japan",
+    "https://laos.jp/": "OxiRS in use, for readers in Japan",
+}
 MONEY = re.compile(r"\$[\d,]+k?")
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 
@@ -83,7 +88,7 @@ def compare(english, japanese):
     for url in sorted(en_links - ja_links):
         if not url.startswith(tuple(ONLY_ENGLISH)):
             problems.append(f"link missing from README_ja.md: {url}")
-    problems += [f"link only in README_ja.md: {u}" for u in sorted(ja_links - en_links)]
+    problems += [f"link only in README_ja.md: {u}" for u in sorted(ja_links - en_links - ONLY_JAPANESE.keys())]
 
     anchors = set(re.findall(r'<a id="([^"]+)">', japanese))
     for url in sorted(set(LINK.findall(japanese))):
