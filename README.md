@@ -86,6 +86,9 @@ Pure Rust compiled to WebAssembly. Nothing to install, no account.
   [![OxiSky: Shinjuku, Tokyo, from the air at sunset, with the map analysis panel](assets/oxisky-shinjuku.webp)](https://sky.cooljapan.tech/)
 
 - **[OxiGIS](https://gis.cooljapan.tech/)** — a full GIS application in a browser tab
+
+  [![OxiGIS: a westward tour from Bangkok to Greenwich (animation)](assets/oxigis-tour.webp)](https://gis.cooljapan.tech/)
+
 - **[COOLJAPAN Playground](https://play.cooljapan.dev/)** — short demos of SciRS2, OxiFFT, OxiGeo, OxiMedia, OxiHuman, OxiArc, OxiZ and MeCrab
 - **[BALLSTORM](https://ballstorm.cooljapan.tech/)** — a brick breaker with a storm of balls, also offline
 

@@ -26,6 +26,7 @@ REPLACED = {
     "https://cooljapan.tech": "https://ja.cooljapan.tech/",
     "https://sky.cooljapan.tech/": "https://sky.cooljapan.tech/ja/",
     "assets/oxisky-shinjuku.webp": "assets/oxisky-shinjuku-ja.webp",
+    "assets/oxigis-tour.webp": "assets/oxigis-tokyo-ja.webp",
     REPO + "README_ja.md": REPO + "README.md",
 }
 # Links left out of README_ja.md on purpose.

@@ -42,6 +42,9 @@ COOLJAPAN は、**KitaSan**（Apache Software Foundation の最初の個人ス�
   [![OxiSky で見た夕方の新宿上空と、地図の解析のパネル](assets/oxisky-shinjuku-ja.webp)](https://sky.cooljapan.tech/ja/)
 
 - **[OxiGIS](https://gis.cooljapan.tech/)**（英語） — ブラウザのタブで動く本格的な GIS アプリケーション
+
+  [![OxiGIS で日本全体から東京駅までズームする動画](assets/oxigis-tokyo-ja.webp)](https://gis.cooljapan.tech/)
+
 - **[COOLJAPAN Playground](https://play.cooljapan.dev/)**（英語） — SciRS2、OxiFFT、OxiGeo、OxiMedia、OxiHuman、OxiArc、OxiZ、MeCrab の短いデモ
 - **[BALLSTORM](https://ballstorm.cooljapan.tech/)**（英語） — ボールが嵐のように増えるブロック崩し。オフラインでも遊べます
 
