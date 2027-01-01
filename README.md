@@ -21,7 +21,15 @@ The goal is not merely portability. It is sovereignty: the ability to run, inspe
 
 **Same software. Same commands. Your infrastructure. Your control.**
 
-📖 **Read the full story:** [Why We Rebuilt 40 Million Lines of the AI & Scientific Stack in 100% Pure Rust](https://medium.com/@kitasanio/why-we-rebuilt-40-million-lines-of-the-ai-scientific-stack-in-100-pure-rust-and-why-its-now-c455dfec3911)
+---
+
+### 👤 Who is KitaSan — and Why This Exists
+
+COOLJAPAN is built independently by **KitaSan** (the first individual sponsor of the Apache Software Foundation and founder of the Apache Newsletter in 2003), without VC backing or corporate sponsorship.
+
+Alongside building this stack, I live in an underserved region of Southeast Asia and personally fund and support local primary school education — helping children gain foundational literacy, arithmetic, and learning spaces where public resources fall short.
+
+Maintaining a 40-million-line sovereign Rust ecosystem and sustaining grassroots educational work on the ground cannot run on goodwill alone. That is why the commercial licences and sponsorships below exist: they keep both the infrastructure and the educational work independent, open-ended, and sustainable over the long term.
 
 ---
 
@@ -74,6 +82,9 @@ Support the ongoing development of the Apache-2.0 ecosystem, or secure commercia
 Pure Rust compiled to WebAssembly. Nothing to install, no account.
 
 - **[OxiSky](https://sky.cooljapan.tech/)** — fly over the cities of Japan in 3D (WebGPU/WebGL2): PLATEAU city models with GSI aerial photos and elevation, plus sea-level, viewshed & terrain analysis. Free to use, in 20 languages, also for Windows & Linux
+
+  [![OxiSky: Shinjuku, Tokyo, from the air at sunset, with the map analysis panel](assets/oxisky-shinjuku.webp)](https://sky.cooljapan.tech/)
+
 - **[OxiGIS](https://gis.cooljapan.tech/)** — a full GIS application in a browser tab
 - **[COOLJAPAN Playground](https://play.cooljapan.dev/)** — short demos of SciRS2, OxiFFT, OxiGeo, OxiMedia, OxiHuman, OxiArc, OxiZ and MeCrab
 - **[BALLSTORM](https://ballstorm.cooljapan.tech/)** — a brick breaker with a storm of balls, also offline

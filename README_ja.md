@@ -17,7 +17,17 @@
 - **ライセンス**: 大半は Apache-2.0 で無償です。一部は[本番利用にスポンサーシップが必要な BSL-1.1](#bsl)、7製品は[商用ライセンス](#licensed)です
 - **日本語サイト**: [ja.cooljapan.tech](https://ja.cooljapan.tech/)
 
-📖 **開発の背景（英語）:** [Why We Rebuilt 40 Million Lines of the AI & Scientific Stack in 100% Pure Rust](https://medium.com/@kitasanio/why-we-rebuilt-40-million-lines-of-the-ai-scientific-stack-in-100-pure-rust-and-why-its-now-c455dfec3911)
+---
+
+<a id="kitasan"></a>
+
+### 👤 KitaSan とは — なぜこれを作っているのか
+
+COOLJAPAN は、**KitaSan**（Apache Software Foundation の最初の個人スポンサーで、2003年に Apache Newsletter を創刊）が、ベンチャーキャピタルの出資も企業の後援も受けずに、独立して開発しています。
+
+私は東南アジアの、支援の行き届かない地域で暮らしています。開発のかたわら、地元の初等教育を私費で支援し、公的な支えが足りない場所で、子どもたちが読み書きと算数の基礎を身につけ、学ぶ場所を得られるよう手伝っています。
+
+4,000万行の Rust エコシステムの保守も、現地での草の根の教育活動も、善意だけでは続けられません。下記の[商用ライセンス](#licensed)と[スポンサーシップ](#sponsor)があるのはそのためです。この基盤と教育活動の両方を、独立したまま、期限を区切らず、長く続けていくための支えになっています。
 
 ---
 
@@ -28,6 +38,9 @@
 ピュア Rust を WebAssembly にしたものです。インストールも登録も要りません。
 
 - **[OxiSky 空中散歩](https://sky.cooljapan.tech/ja/)** — 日本の街の上を自由に飛べる無料の 3D 地図です。PLATEAU の 3D 都市モデルと国土地理院の航空写真・標高を使い、海面上昇、見通し、地形も調べられます。Windows 版と Linux 版もあります
+
+  [![OxiSky で見た夕方の新宿上空と、地図の解析のパネル](assets/oxisky-shinjuku-ja.webp)](https://sky.cooljapan.tech/ja/)
+
 - **[OxiGIS](https://gis.cooljapan.tech/)**（英語） — ブラウザのタブで動く本格的な GIS アプリケーション
 - **[COOLJAPAN Playground](https://play.cooljapan.dev/)**（英語） — SciRS2、OxiFFT、OxiGeo、OxiMedia、OxiHuman、OxiArc、OxiZ、MeCrab の短いデモ
 - **[BALLSTORM](https://ballstorm.cooljapan.tech/)**（英語） — ボールが嵐のように増えるブロック崩し。オフラインでも遊べます
@@ -169,6 +182,7 @@ COOLJAPAN について書いた記事があれば、[issue](https://github.com/c
 
 - **日本語サイト**: [ja.cooljapan.tech](https://ja.cooljapan.tech/)
 - **公式技術ブログ**（英語）: [blog.cooljapan.tech](https://blog.cooljapan.tech)
+- **開発の背景**（英語）: [Why We Rebuilt 40 Million Lines of the AI & Scientific Stack in 100% Pure Rust](https://medium.com/@kitasanio/why-we-rebuilt-40-million-lines-of-the-ai-scientific-stack-in-100-pure-rust-and-why-its-now-c455dfec3911)
 - **Medium**（英語、リリース告知と開発の考え方）: [kitasanio.medium.com](https://kitasanio.medium.com)
 - **LinkedIn**: [KitaSan](https://www.linkedin.com/in/tetsuya)
 - **お問い合わせ**: contact@cooljapan.tech
